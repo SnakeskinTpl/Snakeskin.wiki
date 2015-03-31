@@ -1,0 +1,1 @@
+**[Перейти к оглавлению](https://github.com/kobezzza/Snakeskin/wiki)**
